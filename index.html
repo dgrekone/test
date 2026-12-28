@@ -1,86 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="">
-  <title></title>
+  <title>Project Saitone</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-
 <body>
   <h1>Project Saitone</h1>
   <p>This is the main content page.</p>
 
-  <table border="1" cellpadding="10" cellspacing="0">
-    <tr>
-      <th>Field</th>
-      <th>Value</th>
-    </tr>
-    <tr>
-      <td>Header</td>
-      <td>Project Saitone</td>
-    </tr>
-    <tr>
-      <td>Description</td>
-      <td>Minimal HTML template</td>
-    </tr>
+  <table>
+    <thead>
+      <tr>
+        <th>Table name</th>
+        <th>URL</th>
+        <th>Size</th>
+        <th>Download</th>
+        <th>Rating</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Saitone Database</td>
+        <td>/api/saitone</td>
+        <td>1.2 GB</td>
+        <td><a href="#" class="btn">Download</a></td>
+        <td>★ 4.5</td>
+      </tr>
+      <tr>
+        <td>Saitone API</td>
+        <td>/api/saitone/v1</td>
+        <td>256 MB</td>
+        <td><a href="#" class="btn">Download</a></td>
+        <td>★ 4.8</td>
+      </tr>
+      <tr>
+        <td>Saitone Utils</td>
+        <td>/lib/saitone</td>
+        <td>128 MB</td>
+        <td><a href="#" class="btn">Download</a></td>
+        <td>★ 4.2</td>
+      </tr>
+    </tbody>
   </table>
 
-  <!-- Carousel Container -->
-  <div class="swiper mySwiper">
-    <div class="swiper-wrapper">
-      <div class="swiper-slide">
-        <div class="carousel-card">
-          <h2>Feature 1</h2>
-          <p>Minimal and clean design for your projects.</p>
-          <button class="btn">Learn More</button>
-        </div>
-      </div>
-      <div class="swiper-slide">
-        <div class="carousel-card">
-          <h2>Feature 2</h2>
-          <p>Fast and responsive across all devices.</p>
-          <button class="btn">Learn More</button>
-        </div>
-      </div>
-      <div class="swiper-slide">
-        <div class="carousel-card">
-          <h2>Feature 3</h2>
-          <p>Easy to customize and extend.</p>
-          <button class="btn">Learn More</button>
-        </div>
-      </div>
-      <div class="swiper-slide">
-        <div class="carousel-card">
-          <h2>Feature 4</h2>
-          <p>Seamless integration with frameworks.</p>
-          <button class="btn">Learn More</button>
-        </div>
-      </div>
-    </div>
-    <div class="swiper-pagination"></div>
-    <div class="swiper-button-next"></div>
-    <div class="swiper-button-prev"></div>
-  </div>
 
-  <!-- Swiper JS -->
-  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-  <script>
-    var swiper = new Swiper(".mySwiper", {
-      spaceBetween: 30,
-      pagination: {
-        el: ".swiper-pagination",
-        clickable: true,
-      },
-      navigation: {
-        nextEl: ".swiper-button-next",
-        prevEl: ".swiper-button-prev",
-      },
-      loop: true,
-    });
-  </script>
 </body>
-
-</html
+</html>
